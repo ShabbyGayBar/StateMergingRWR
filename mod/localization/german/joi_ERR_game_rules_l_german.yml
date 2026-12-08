@@ -1,0 +1,16 @@
+﻿l_german:
+ rule_joi_ERR_workforce_ratio:0 "Grundbeschäftigtenrate"
+ setting_joi_ERR_workforce_ratio_40:0 "40%"
+ setting_joi_ERR_workforce_ratio_40_desc:0 "Legt die Grundbeschäftigtenrate auf 40% fest."
+ setting_joi_ERR_workforce_ratio_35:0 "35% (Standard)"
+ setting_joi_ERR_workforce_ratio_35_desc:0 "Legt die Grundbeschäftigtenrate auf 35% fest, den Standardwert von #B Explorable Real-World Resources#!."
+ setting_joi_ERR_workforce_ratio_30:0 "30%"
+ setting_joi_ERR_workforce_ratio_30_desc:0 "Legt die Grundbeschäftigtenrate auf 30% fest."
+ setting_joi_ERR_workforce_ratio_25:0 "25%"
+ setting_joi_ERR_workforce_ratio_25_desc:0 "Legt die Grundbeschäftigtenrate auf 25% fest, den Standardwert des #B Grundspiels#!.\n@warning! Dies kann zu einer ungewöhnlich hohen #O Geburtenrate#! und einer ungewöhnlich starken Zunahme der [Concept('concept_radical', 'Radikalen')] führen."
+ adjustment_40_working_adult_ratio_modifier:0 "Grundbeschäftigtenrate: 40%"
+ adjustment_30_working_adult_ratio_modifier:0 "Grundbeschäftigtenrate: 30%"
+ adjustment_25_working_adult_ratio_modifier:0 "Grundbeschäftigtenrate: 25%"
+ # Werftbeschäftigte
+ building_group_bg_ship_construction_employee_mult: "Werftbeschäftigte"
+ building_group_bg_ship_construction_employee_mult_desc: "Ein Bonus oder Malus auf die Anzahl der Werftbeschäftigten"

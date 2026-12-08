@@ -507,6 +507,14 @@ REPLACE_OR_CREATE:state_trait_massif_central = {#中央山脉
 		battle_defense_owned_province_mult = 0.1
 		state_building_construction_sector_max_level_add = -5
 	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+			state_building_construction_sector_max_level_add = 5
+		}
+	}
 }
 
 REPLACE_OR_CREATE:state_trait_carpathian = {#喀尔巴阡山脉
@@ -518,6 +526,14 @@ REPLACE_OR_CREATE:state_trait_carpathian = {#喀尔巴阡山脉
 		building_group_bg_agriculture_throughput_add = 0.05
 		battle_defense_owned_province_mult = 0.1
 		state_building_construction_sector_max_level_add = -5
+	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+			state_building_construction_sector_max_level_add = 5
+		}
 	}
 }
 
@@ -532,6 +548,13 @@ REPLACE_OR_CREATE:state_trait_yunnan_guizhou_plateau = {#云贵高原
 		unit_provinces_lost_mult = -0.25
 		state_building_construction_sector_max_level_add = -5
 	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+		}
+	}
 }
 
 REPLACE_OR_CREATE:state_trait_anatolia_plateau = {#安纳托利亚高原
@@ -544,6 +567,14 @@ REPLACE_OR_CREATE:state_trait_anatolia_plateau = {#安纳托利亚高原
 		battle_defense_owned_province_mult = 0.1
 		state_building_construction_sector_max_level_add = -5
 		unit_provinces_lost_mult = -0.25
+	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_infrastructure_mult = 0.05
+			state_building_construction_sector_max_level_add = 5
+		}
 	}
 }
 
@@ -558,6 +589,14 @@ REPLACE_OR_CREATE:state_trait_deccan_plateau = {#德干高原
 		battle_defense_owned_province_mult = 0.1
 		state_building_construction_sector_max_level_add = -5
 	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+			state_building_construction_sector_max_level_add = 5
+		}
+	}
 }
 
 REPLACE_OR_CREATE:state_trait_pamir_plateau = {#帕米尔高原
@@ -569,6 +608,13 @@ REPLACE_OR_CREATE:state_trait_pamir_plateau = {#帕米尔高原
 		battle_defense_owned_province_mult = 0.2
 		unit_provinces_lost_mult = -0.5
 		state_building_construction_sector_max_level_add = -10
+	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+		}
 	}
 }
 
@@ -582,6 +628,13 @@ REPLACE_OR_CREATE:state_trait_balkh_plateau = {#巴尔赫高原
 		unit_provinces_lost_mult = -0.33
 		state_building_construction_sector_max_level_add = -10
 	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+		}
+	}
 }
 
 REPLACE_OR_CREATE:state_trait_persia_plateau = {#波斯高原
@@ -592,6 +645,13 @@ REPLACE_OR_CREATE:state_trait_persia_plateau = {#波斯高原
 		battle_defense_owned_province_mult = 0.1
 		unit_provinces_lost_mult = -0.33
 		state_building_construction_sector_max_level_add = -5
+	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+		}
 	}
 }
 
@@ -605,6 +665,13 @@ REPLACE_OR_CREATE:state_trait_hindu_kush_mountains = {#兴都库什山脉
 		unit_provinces_lost_mult = -0.5
 		state_building_construction_sector_max_level_add = -10
 	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+		}
+	}
 }
 
 REPLACE_OR_CREATE:state_trait_balochistan_mountains = {#俾路支山脉
@@ -616,6 +683,13 @@ REPLACE_OR_CREATE:state_trait_balochistan_mountains = {#俾路支山脉
 		battle_defense_owned_province_mult = 0.2
 		unit_provinces_lost_mult = -0.25
 		state_building_construction_sector_max_level_add = -10
+	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+		}
 	}
 }
 
@@ -629,6 +703,13 @@ REPLACE_OR_CREATE:state_trait_altai_mountains = {#阿尔泰山
 		battle_defense_owned_province_mult = 0.2
 		unit_provinces_lost_mult = -0.33
 		state_building_construction_sector_max_level_add = -10
+	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+		}
 	}
 }
 
@@ -812,6 +893,14 @@ REPLACE_OR_CREATE:state_trait_scottish_highlands = {#苏格兰高地
 		battle_defense_owned_province_mult = 0.1
 		state_building_construction_sector_max_level_add = -5
 	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+			state_building_construction_sector_max_level_add = 5
+		}
+	}
 }
 
 REPLACE_OR_CREATE:state_trait_rocky_mountains = {#洛基山脉
@@ -824,6 +913,13 @@ REPLACE_OR_CREATE:state_trait_rocky_mountains = {#洛基山脉
 		unit_provinces_lost_mult = -0.25
 		state_building_construction_sector_max_level_add = -5
 	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+		}
+	}
 }
 
 REPLACE_OR_CREATE:state_trait_sierra_madre_occidental = {
@@ -834,6 +930,13 @@ REPLACE_OR_CREATE:state_trait_sierra_madre_occidental = {
 		state_infrastructure_mult = -0.10
 		battle_defense_owned_province_mult = 0.1
 		state_building_construction_sector_max_level_add = -5
+	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+		}
 	}
 }
 
@@ -846,6 +949,13 @@ REPLACE_OR_CREATE:state_trait_sierra_madre_oriental = {
 		battle_defense_owned_province_mult = 0.1
 		state_building_construction_sector_max_level_add = -5
 	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+		}
+	}
 }
 
 REPLACE_OR_CREATE:state_trait_central_american_cordilleras = {
@@ -857,6 +967,13 @@ REPLACE_OR_CREATE:state_trait_central_american_cordilleras = {
 		battle_defense_owned_province_mult = 0.05
 		state_building_construction_sector_max_level_add = -5
 	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+		}
+	}
 }
 
 REPLACE_OR_CREATE:state_trait_wasatch_range = {
@@ -867,7 +984,15 @@ REPLACE_OR_CREATE:state_trait_wasatch_range = {
 		state_construction_mult = -0.20
 		battle_defense_owned_province_mult = 0.05
 		unit_provinces_lost_mult = -0.15
-		state_building_construction_sector_max_level_add = -10
+		state_building_construction_sector_max_level_add = -5
+	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+			state_building_construction_sector_max_level_add = 5
+		}
 	}
 }
 
@@ -936,6 +1061,14 @@ REPLACE_OR_CREATE:state_trait_alps_mountains = {#阿尔卑斯
 		unit_provinces_lost_mult = -0.33
 		state_building_construction_sector_max_level_add = -5
 	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+			state_building_construction_sector_max_level_add = 5
+		}
+	}
 }
 
 REPLACE_OR_CREATE:state_trait_himalayas_mountains = {#喜马拉雅
@@ -948,6 +1081,13 @@ REPLACE_OR_CREATE:state_trait_himalayas_mountains = {#喜马拉雅
 		unit_provinces_lost_mult = -0.75
 		state_building_construction_sector_max_level_add = -10
 	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+		}
+	}
 }
 
 REPLACE_OR_CREATE:state_trait_caucasus_mountains = {#高加索山脉
@@ -959,6 +1099,32 @@ REPLACE_OR_CREATE:state_trait_caucasus_mountains = {#高加索山脉
 		battle_defense_owned_province_mult = 0.2
 		unit_provinces_lost_mult = -0.33
 		state_building_construction_sector_max_level_add = -5
+	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+		}
+	}
+}
+
+REPLACE_OR_CREATE:state_trait_armenian_highlands = {#亚美尼亚高原
+	icon = "gfx/interface/icons/state_trait_icons/mountain.dds"
+
+	modifier = {
+		state_construction_mult = -0.1
+		state_infrastructure_mult = -0.1
+		battle_defense_owned_province_mult = 0.15
+		unit_provinces_lost_mult = -0.25
+		state_building_construction_sector_max_level_add = -5
+	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+		}
 	}
 }
 
@@ -1000,6 +1166,14 @@ REPLACE_OR_CREATE:state_trait_atlas_mountains = {#阿斯特拉山脉
 		unit_provinces_lost_mult = -0.15
 		state_building_construction_sector_max_level_add = -5
 	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+			state_building_construction_sector_max_level_add = 5
+		}
+	}
 }
 
 REPLACE_OR_CREATE:state_trait_zagros_mountains = {
@@ -1012,6 +1186,13 @@ REPLACE_OR_CREATE:state_trait_zagros_mountains = {
 		unit_provinces_lost_mult = -0.33
 		state_building_construction_sector_max_level_add = -10
 	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+		}
+	}
 }
 
 REPLACE_OR_CREATE:state_trait_alborz_mountains = {
@@ -1023,6 +1204,14 @@ REPLACE_OR_CREATE:state_trait_alborz_mountains = {
 		battle_defense_owned_province_mult = 0.1
 		unit_provinces_lost_mult = -0.25
 		state_building_construction_sector_max_level_add = -10
+	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+			state_building_construction_sector_max_level_add = 5
+		}
 	}
 }
 
@@ -1167,6 +1356,14 @@ REPLACE_OR_CREATE:state_trait_andes = {#安第斯山脉
 		unit_provinces_lost_mult = -0.25
 		state_building_construction_sector_max_level_add = -5
 	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+			state_building_construction_sector_max_level_add = 5
+		}
+	}
 }
 
 REPLACE_OR_CREATE:state_trait_pampas = {#潘帕斯草原
@@ -1293,6 +1490,14 @@ REPLACE_OR_CREATE:state_trait_pyrenees_mountains = {#比利牛斯山脉
 		unit_provinces_lost_mult = -0.25
 		state_building_construction_sector_max_level_add = -5
 	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+			state_building_construction_sector_max_level_add = 5
+		}
+	}
 }
 
 REPLACE_OR_CREATE:state_trait_ural_mountains = {#乌拉尔山脉
@@ -1304,6 +1509,13 @@ REPLACE_OR_CREATE:state_trait_ural_mountains = {#乌拉尔山脉
 		battle_defense_owned_province_mult = 0.2
 		unit_provinces_lost_mult = -0.33
 		state_building_construction_sector_max_level_add = -5
+	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+		}
 	}
 }
 
@@ -1354,6 +1566,13 @@ REPLACE_OR_CREATE:state_trait_cascades = {
 		battle_defense_owned_province_mult = 0.15
 		unit_provinces_lost_mult = -0.25
 	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+		}
+	}
 }
 
 REPLACE_OR_CREATE:state_trait_malaria = {#疟疾
@@ -1403,6 +1622,14 @@ REPLACE_OR_CREATE:state_trait_great_dividing_range = {
 		battle_defense_owned_province_mult = 0.05
 		unit_provinces_lost_mult = -0.15
 	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+			state_building_construction_sector_max_level_add = 5
+		}
+	}
 }
 
 REPLACE_OR_CREATE:state_trait_paektu_mountain = {#白头山
@@ -1413,6 +1640,14 @@ REPLACE_OR_CREATE:state_trait_paektu_mountain = {#白头山
 		battle_defense_owned_province_mult = 0.1
 		unit_provinces_lost_mult = -0.15
 		state_building_construction_sector_max_level_add = -5
+	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+			state_building_construction_sector_max_level_add = 5
+		}
 	}
 }
 
@@ -1441,6 +1676,15 @@ REPLACE_OR_CREATE:state_trait_mount_lebanon = {#黎巴嫩山区
 		state_infrastructure_mult = -0.05
 		battle_defense_owned_province_mult = 0.1
 		unit_provinces_lost_mult = -0.15
+		state_building_construction_sector_max_level_add = -5
+	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+			state_building_construction_sector_max_level_add = 5
+		}
 	}
 }
 
@@ -1453,6 +1697,14 @@ REPLACE_OR_CREATE:state_trait_balkan_mountains = {#巴尔干山脉
 		unit_provinces_lost_mult = -0.25
 		state_building_construction_sector_max_level_add = -5
 	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+			state_building_construction_sector_max_level_add = 5
+		}
+	}
 }
 
 REPLACE_OR_CREATE:state_trait_dinaric_alps = {#迪纳拉山脉
@@ -1464,6 +1716,13 @@ REPLACE_OR_CREATE:state_trait_dinaric_alps = {#迪纳拉山脉
 		unit_provinces_lost_mult = -0.15
 		state_building_construction_sector_max_level_add = -5
 	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+		}
+	}
 }
 
 REPLACE_OR_CREATE:state_trait_rila_mountains = {#里拉山脉
@@ -1473,6 +1732,13 @@ REPLACE_OR_CREATE:state_trait_rila_mountains = {#里拉山脉
 		state_infrastructure_mult = -0.1
 		battle_defense_owned_province_mult = 0.1
 		unit_provinces_lost_mult = -0.15
+	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+		}
 	}
 }
 
@@ -1486,16 +1752,32 @@ REPLACE_OR_CREATE:state_trait_prokletije_mountains = {#诅咒山脉
 		unit_provinces_lost_mult = -0.33
 		state_building_construction_sector_max_level_add = -5
 	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+		}
+	}
 }
 
 REPLACE_OR_CREATE:state_trait_shar_planina = {#什哈尔山脉
     icon = "gfx/interface/icons/state_trait_icons/mountain.dds"
 	
 	modifier = {
+		state_construction_mult = -0.1
 		state_infrastructure_mult = -0.1
 		battle_defense_owned_province_mult = 0.05
 		unit_provinces_lost_mult = -0.15
 		state_building_construction_sector_max_level_add = -5
+	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+			state_building_construction_sector_max_level_add = 5
+		}
 	}
 }
 
@@ -1507,6 +1789,13 @@ REPLACE_OR_CREATE:state_trait_pindus_mountains = {#潘多斯山脉
 		battle_defense_owned_province_mult = 0.05
 		unit_provinces_lost_mult = -0.15
 	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_infrastructure_mult = 0.05
+		}
+	}
 }
 
 REPLACE_OR_CREATE:state_trait_olympus_mountains = {#奥林匹斯山
@@ -1514,6 +1803,13 @@ REPLACE_OR_CREATE:state_trait_olympus_mountains = {#奥林匹斯山
 	
 	modifier = {
 		state_infrastructure_mult = -0.1
+	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_infrastructure_mult = 0.05
+		}
 	}
 }
 
@@ -1527,6 +1823,13 @@ REPLACE_OR_CREATE:state_trait_taygetus_mountains = {#塔伊格托斯山
 		unit_provinces_lost_mult = -0.25
 		state_building_construction_sector_max_level_add = -5
 	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+		}
+	}
 }
 
 REPLACE_OR_CREATE:state_trait_hengduan_mountains = {#横断山脉
@@ -1539,16 +1842,32 @@ REPLACE_OR_CREATE:state_trait_hengduan_mountains = {#横断山脉
 		unit_provinces_lost_mult = -0.33
 		state_building_construction_sector_max_level_add = -5
 	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+		}
+	}
 }
 
 REPLACE_OR_CREATE:state_trait_qinling_mountains = {#秦岭
     icon = "gfx/interface/icons/state_trait_icons/mountain.dds"
 	
 	modifier = {
+		state_construction_mult = -0.1
 		state_infrastructure_mult = -0.1
 		battle_defense_owned_province_mult = 0.1
 		unit_provinces_lost_mult = -0.15
 		state_building_construction_sector_max_level_add = -5
+	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+			state_building_construction_sector_max_level_add = 5
+		}
 	}
 }
 
@@ -1560,16 +1879,31 @@ REPLACE_OR_CREATE:state_trait_wushan_mountains = {#巫山山脉
 		battle_defense_owned_province_mult = 0.15
 		unit_provinces_lost_mult = -0.25
 	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_infrastructure_mult = 0.05
+		}
+	}
 }
 
 REPLACE_OR_CREATE:state_trait_taihang_mountains = {#太行山脉
     icon = "gfx/interface/icons/state_trait_icons/mountain.dds"
 	
 	modifier = {
+		state_construction_mult = -0.1
 		state_infrastructure_mult = -0.1
 		battle_defense_owned_province_mult = 0.1
 		unit_provinces_lost_mult = -0.15
 		state_building_construction_sector_max_level_add = -5
+	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+		}
 	}
 }
 
@@ -1619,7 +1953,7 @@ REPLACE_OR_CREATE:state_trait_west_europe_plains = {#西欧平原
 	modifier = {
 		building_group_bg_agriculture_throughput_add = 0.1
 		building_group_bg_plantations_throughput_add = 0.1
-		state_infrastructure_add = 20
+		state_infrastructure_add = 25
 	}
 }
 
@@ -1629,7 +1963,7 @@ REPLACE_OR_CREATE:state_trait_east_europe_plains = {#东欧大平原
 	modifier = {
 		building_group_bg_agriculture_throughput_add = 0.1
 		building_group_bg_ranching_throughput_add = 0.1
-		state_infrastructure_add = 5
+		state_infrastructure_add = 20
 	}
 }
 
@@ -1643,6 +1977,13 @@ REPLACE_OR_CREATE:state_trait_wuyi_mountains = {#武夷山脉
 		unit_provinces_lost_mult = -0.25
 		state_building_construction_sector_max_level_add = -5
 		building_tea_plantation_throughput_add = 0.2
+	}
+
+	technology_modifier = {
+		technologies = { dynamite }
+		modifier = {
+			state_construction_mult = 0.05
+		}
 	}
 }
 
@@ -1709,8 +2050,6 @@ REPLACE_OR_CREATE:state_trait_pontus = {#本都
 		building_group_bg_agriculture_throughput_add = 0.1
 		building_group_bg_plantations_throughput_add = 0.1
 		building_tea_plantation_throughput_add = 0.1 # For a total of 0.2 tea throughput
-		battle_defense_owned_province_mult = 0.15
-		unit_provinces_lost_mult = -0.25
 	}
 }
 

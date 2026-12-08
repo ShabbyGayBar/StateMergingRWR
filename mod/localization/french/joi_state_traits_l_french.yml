@@ -62,6 +62,13 @@
  state_trait_ota_river: "Rivière Ōta"
  state_trait_athabasca_river: "Rivière Athabasca"
  state_trait_kitakami_river: "Fleuve Kitakami"
+ state_trait_kama_river: "Rivière Kama"
+ state_trait_oka_river: "Rivière Oka"
+ state_trait_ural_river: "Fleuve Oural"
+ state_trait_neva_river: "Fleuve Neva"
+ state_trait_northern_dvina_river: "Fleuve Dvina septentrionale"
+ state_trait_pechora_river: "Fleuve Petchora"
+ state_trait_lena_river: "Fleuve Léna"
 
  # Canal 
  state_trait_grand_canal_of_china: "Grand Canal de Chine"
@@ -277,6 +284,7 @@
  state_trait_po_vally: "Vallée du Pô"
  state_trait_bohemian_basin: "Bassin de Bohême"
  state_trait_nile_river_delta: "Delta du Nil"
+ state_trait_armenian_highlands: "Haut-plateau arménien"
  state_trait_japan_whaling: "Chasse à la baleine japonaise"
 
  # Ports

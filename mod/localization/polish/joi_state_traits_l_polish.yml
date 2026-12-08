@@ -60,6 +60,13 @@ state_trait_meuse_river: "Moza"
  state_trait_ota_river: "Rzeka Ōta"
  state_trait_athabasca_river: "Rzeka Athabaska"
  state_trait_kitakami_river: "Rzeka Kitakami"
+ state_trait_kama_river: "Rzeka Kama"
+ state_trait_oka_river: "Rzeka Oka"
+ state_trait_ural_river: "Rzeka Ural"
+ state_trait_neva_river: "Rzeka Newa"
+ state_trait_northern_dvina_river: "Rzeka Dwina Północna"
+ state_trait_pechora_river: "Rzeka Peczora"
+ state_trait_lena_river: "Rzeka Lena"
 
 # Canals
 state_trait_grand_canal_of_china: "Wielki Kanał Pekin–Hangzhou"
@@ -276,6 +283,7 @@ state_trait_del_ebre_delta: "Delta Ebro"
 state_trait_po_vally: "Dolina Padu"
 state_trait_bohemian_basin: "Kotlina Czeska"
  state_trait_nile_river_delta: "Delta Nilu"
+ state_trait_armenian_highlands: "Wyżyna Armeńska"
 state_trait_japan_whaling: "Japońskie wielorybnictwo"
 
 # Ports

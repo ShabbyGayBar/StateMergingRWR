@@ -1,0 +1,6 @@
+﻿l_german:
+ building_coal_mine_discovered_resource:0 "Kohleminen"
+ building_iron_mine_discovered_resource:0 "Eisenminen"
+ building_sulfur_mine_discovered_resource:0 "Schwefelminen"
+ building_lead_mine_discovered_resource:0 "Bleiminen"
+ building_copper_mine_discovered_resource:0 "Kupferminen"

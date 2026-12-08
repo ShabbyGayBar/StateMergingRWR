@@ -61,6 +61,13 @@
  state_trait_ota_river: "Река Ота"
  state_trait_athabasca_river: "Река Атабаска"
  state_trait_kitakami_river: "Река Китаками"
+ state_trait_kama_river: "Река Кама"
+ state_trait_oka_river: "Река Ока"
+ state_trait_ural_river: "Река Урал"
+ state_trait_neva_river: "Река Нева"
+ state_trait_northern_dvina_river: "Река Северная Двина"
+ state_trait_pechora_river: "Река Печора"
+ state_trait_lena_river: "Река Лена"
  state_trait_musi_river: "Река Муси"
 
  # Каналы
@@ -278,6 +285,7 @@
  state_trait_po_vally: "Долина По"
  state_trait_bohemian_basin: "Чешская котловина"
  state_trait_nile_river_delta: "Дельта Нила"
+ state_trait_armenian_highlands: "Армянское нагорье"
  state_trait_japan_whaling: "Японский китобойный промысел"
 
  # Порты

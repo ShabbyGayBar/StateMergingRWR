@@ -61,6 +61,13 @@
  state_trait_ota_river: "Ōta Nehri"
  state_trait_athabasca_river: "Athabasca Nehri"
  state_trait_kitakami_river: "Kitakami Nehri"
+ state_trait_kama_river: "Kama Nehri"
+ state_trait_oka_river: "Oka Nehri"
+ state_trait_ural_river: "Ural Nehri"
+ state_trait_neva_river: "Neva Nehri"
+ state_trait_northern_dvina_river: "Kuzey Dvina Nehri"
+ state_trait_pechora_river: "Peçora Nehri"
+ state_trait_lena_river: "Lena Nehri"
  # Kanallar
  state_trait_grand_canal_of_china: "Pekin-Hangzhou Büyük Kanalı"
  state_trait_rhine_main_danube_canal: "Ren-Main-Tuna Kanalı"
@@ -276,6 +283,7 @@
  state_trait_po_vally: "Po Vadisi"
  state_trait_bohemian_basin: "Bohemya Havzası"
  state_trait_nile_river_delta: "Nil Deltası"
+ state_trait_armenian_highlands: "Ermeni Yaylası"
  # Liman Bölgeleri
  state_trait_kiel_port: "Kiel Rıhtımları"
  state_trait_singapore_port: "Singapur Limanı"

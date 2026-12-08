@@ -60,6 +60,13 @@
     state_trait_ota_river: "Ōta River"
     state_trait_athabasca_river: "Athabasca River"
     state_trait_kitakami_river: "Kitakami River"
+    state_trait_kama_river: "Kama River"
+    state_trait_oka_river: "Oka River"
+    state_trait_ural_river: "Ural River"
+    state_trait_neva_river: "Neva River"
+    state_trait_northern_dvina_river: "Northern Dvina River"
+    state_trait_pechora_river: "Pechora River"
+    state_trait_lena_river: "Lena River"
 
     # Canals
     state_trait_grand_canal_of_china: "Grand Canal of China"
@@ -276,6 +283,7 @@
     state_trait_po_vally: "Po Valley"
     state_trait_bohemian_basin: "Bohemian Basin"
     state_trait_nile_river_delta: "Nile Delta"
+    state_trait_armenian_highlands: "Armenian Highlands"
     state_trait_japan_whaling: "Japanese Whaling"
 
     # Ports

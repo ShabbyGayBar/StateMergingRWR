@@ -279,6 +279,7 @@ REPLACE_OR_CREATE:state_trait_moldova_river = {#摩尔多瓦河
 		state_infrastructure_add = 15
 		state_market_access_price_impact = 0.025
 		building_group_bg_agriculture_throughput_add = 0.1
+		battle_defense_owned_province_mult = 0.025
 	}
 }
 
@@ -1483,7 +1484,7 @@ REPLACE_OR_CREATE:state_trait_marne_river = {#马恩河
 	
 	modifier = {
 		state_infrastructure_add = 10
-		state_market_access_price_impact = 0.025
+		state_market_access_price_impact = 0.05
 		battle_defense_owned_province_mult = 0.025
 	}
 }
@@ -1831,6 +1832,7 @@ REPLACE_OR_CREATE:state_trait_maritsa_river = {#马里查河
 	modifier = {
 		state_infrastructure_add = 10
 		state_market_access_price_impact = 0.025
+		battle_defense_owned_province_mult = 0.025
 	}
 }
 
@@ -1849,5 +1851,83 @@ REPLACE_OR_CREATE:state_trait_kitakami_river = {#北上川
 	modifier = {
 		state_infrastructure_add = 15
 		state_market_access_price_impact = 0.025
+	}
+}
+
+REPLACE_OR_CREATE:state_trait_kama_river = {#卡玛河
+	icon = "gfx/interface/icons/state_trait_icons/river.dds"
+	
+	modifier = {
+		state_infrastructure_add = 15
+		state_market_access_price_impact = 0.025
+	}
+}
+
+REPLACE_OR_CREATE:state_trait_oka_river = {#奥卡河
+	icon = "gfx/interface/icons/state_trait_icons/river.dds"
+	
+	modifier = {
+		state_infrastructure_add = 20
+		state_market_access_price_impact = 0.05
+		battle_defense_owned_province_mult = 0.025
+	}
+}
+
+REPLACE_OR_CREATE:state_trait_ural_river = {#乌拉尔河
+	icon = "gfx/interface/icons/state_trait_icons/river.dds"
+	
+	modifier = {
+		state_infrastructure_add = 10
+		state_market_access_price_impact = 0.025
+		battle_defense_owned_province_mult = 0.05
+	}
+}
+
+REPLACE_OR_CREATE:state_trait_neva_river = {#涅瓦河
+	icon = "gfx/interface/icons/state_trait_icons/river.dds"
+	
+	modifier = {
+		state_infrastructure_add = 30
+		state_market_access_price_impact = 0.025
+		battle_defense_owned_province_mult = 0.05
+	}
+}
+
+REPLACE_OR_CREATE:state_trait_northern_dvina_river = {#北德维纳河
+	icon = "gfx/interface/icons/state_trait_icons/river.dds"
+	
+	modifier = {
+		state_infrastructure_add = 10
+		state_market_access_price_impact = 0.025
+	}
+}
+
+REPLACE_OR_CREATE:state_trait_angara_river = {#安加拉河
+	icon = "gfx/interface/icons/state_trait_icons/river.dds"
+	
+	modifier = {
+		state_infrastructure_add = 15
+		goods_output_electricity_mult = 0.2
+		state_market_access_price_impact = 0.025
+	}
+}
+
+REPLACE_OR_CREATE:state_trait_pechora_river = {#伯朝拉河
+	icon = "gfx/interface/icons/state_trait_icons/river.dds"
+	
+	modifier = {
+		state_infrastructure_add = 10
+		state_market_access_price_impact = 0.025
+		battle_defense_owned_province_mult = 0.05
+	}
+}
+
+REPLACE_OR_CREATE:state_trait_lena_river = {#勒拿河
+	icon = "gfx/interface/icons/state_trait_icons/river.dds"
+	
+	modifier = {
+		state_infrastructure_add = 15
+		state_market_access_price_impact = 0.025
+		battle_defense_owned_province_mult = 0.025
 	}
 }

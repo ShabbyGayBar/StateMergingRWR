@@ -61,6 +61,13 @@
  state_trait_ota_river: "太田川"
  state_trait_athabasca_river: "阿萨巴斯卡河"
  state_trait_kitakami_river: "北上川"
+ state_trait_kama_river: "卡玛河"
+ state_trait_oka_river: "奥卡河"
+ state_trait_ural_river: "乌拉尔河"
+ state_trait_neva_river: "涅瓦河"
+ state_trait_northern_dvina_river: "北德维纳河"
+ state_trait_pechora_river: "伯朝拉河"
+ state_trait_lena_river: "勒拿河"
  #运河
  state_trait_grand_canal_of_china: "京杭大运河"
  state_trait_rhine_main_danube_canal: "莱茵-美因-多瑙运河"
@@ -276,6 +283,7 @@
  state_trait_po_vally: "波河河谷"
  state_trait_bohemian_basin: "波西米亚盆地"
  state_trait_nile_river_delta: "尼罗河三角洲"
+ state_trait_armenian_highlands: "亚美尼亚高原"
  #港区
  state_trait_kiel_port: "基尔港区"
  state_trait_singapore_port: "新加坡港"
